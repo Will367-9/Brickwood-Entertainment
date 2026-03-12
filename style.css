@@ -1,0 +1,145 @@
+html {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.main-header {
+    background-image: url("Images/Brickwood entertainment.png");
+    background-size: cover;
+    padding: 5em;
+}
+
+/* NAVIGATION */
+.menu-bar {
+    text-align: center;
+}
+
+.nav li {
+    display: inline;
+}
+
+.nav a {
+    padding: 5em;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    background-color: black;
+}
+
+.main-nav {
+    text-align: center;
+}
+
+/* PROJECT LAYOUT (IMAGE LEFT, TEXT RIGHT) */
+.project {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin: 3em 0;
+}
+
+/* IMAGE STYLING */
+.project-image {
+    width: 900px;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* TEXT STYLING */
+.project-text {
+    color: aliceblue;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+/* EXTRA STYLES */
+.image-brick {
+    width: 900px;
+    height: 500px;
+}
+
+.welcome-text {
+    color: aliceblue;
+    text-align: center;
+}
+
+.film-producing-text {
+    text-align: center;
+    color: aliceblue;
+    padding-bottom: 0%;
+}
+
+.email-info {
+    color: rgb(97, 97, 255);
+    text-align: center;
+    display: block;
+    margin-top: 1em;
+}
+
+/* CENTER HOMEPAGE IMAGE */
+.center-image {
+    display: flex;
+    margin-top: 2em;
+    justify-content: space-between;
+    padding: 0%;
+    margin: auto;
+}
+
+.home-image {
+    width: 600px;
+    height: auto;
+    padding-top: 2em;
+}
+
+/* VIDEO STYLING (CENTERED + MATCH IMAGE SIZE + CONTROLS) */
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin: 2em 0;
+}
+
+.video-container video {
+    width: 900px;
+    height: 500px;
+    object-fit: cover;
+    border: 3px solid aliceblue;
+    border-radius: 10px;
+}
+
+.Paragraph-Will {
+ color: rgb(162, 162, 162);
+}
+
+.Isaiah {
+    width: 600px;
+    height: auto;
+    padding-top: 2em;
+}
+
+.IH-Text{
+    color: rgb(160, 160, 160);
+}
+
+.Brodie {
+    width: 600px;
+    height: auto;
+    padding-top: 2em;
+}
+
+.Brodie-Text {
+    color: rgb(150, 153, 156);
+}
+
+.center-image p {
+    padding-left: 4em;
+    padding-top: 6em;
+}
+
+.staff-text {
+    color: rgb(93, 23, 255);
+    text-align: center;
+}
+
